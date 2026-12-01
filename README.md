@@ -24,7 +24,7 @@
 </table>
 
 <figure>
-  <img src="assets/figure1.png" alt="Figure 1. Six-phase implementation sequence">
+  <img src="figure1.png" alt="Figure 1. Six-phase implementation sequence">
   <figcaption>Figure 1. Six-phase implementation sequence. Phase 6 operates across the full implementation period and beyond Year 5.</figcaption>
 </figure>
 
@@ -33,7 +33,7 @@
 <p>The methodology will operate as a connected analytical process. Historical and frequently updated information will be organized through data-processing and quality-control procedures, analyzed using economic and predictive techniques, and translated into decision-support outputs. Stakeholder interpretation and observed conditions will provide feedback for subsequent model evaluation and refinement.</p>
 
 <figure>
-  <img src="assets/figure2.png" alt="Figure 2. Data-to-decision architecture">
+  <img src="figure2.png" alt="Figure 2. Data-to-decision architecture">
   <figcaption>Figure 2. Data-to-decision architecture linking information inputs, analytical processing, intelligence outputs, and stakeholder response.</figcaption>
 </figure>
 
